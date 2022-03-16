@@ -12,6 +12,8 @@ Now add your date field to the list of fields. The field formatting or label can
 
 Next you open the settings for this format and map the fields in the available select lists. Most commonly that's the date field and the title.
 
+![field-mapping](https://user-images.githubusercontent.com/842066/158639177-fae26573-b584-4773-b342-1fd83270337e.png)
+
 Save the settings and update the preview, and there's your calendar.
 
 But what's that? The title of the event looks odd (has escaped markup) and there's eventually a warning: "The "Multiple field setting" for the field_datedate field is currently to display all in one row, which is not recommended."
