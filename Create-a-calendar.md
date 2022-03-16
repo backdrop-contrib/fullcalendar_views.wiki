@@ -4,6 +4,8 @@ The create a new view (on /admin/structure/views/add), for example a page. Choos
 
 As Display format choose "Fullcalendar NG". Items to display - "unlimited", uncheck "Use a pager".
 
+![create-a-page](https://user-images.githubusercontent.com/842066/158637613-46451cbc-f971-4a54-a182-1e2ebbe91b80.png)
+
 Continue and configure.
 
 Now add your date field to the list of fields. The field formatting or label can safely be ignored - they don't play any role with the "Fullcalendar NG" setting.
