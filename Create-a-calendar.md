@@ -23,3 +23,4 @@ Easy to fix:
 
 That's it.
 
+![first-calendar](https://user-images.githubusercontent.com/842066/158638590-67fa5117-59e1-4780-bef7-c0d87e7b81e8.png)
