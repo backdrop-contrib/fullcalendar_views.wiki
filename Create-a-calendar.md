@@ -10,7 +10,7 @@ Continue and configure.
 
 Now add your date field to the list of fields. The field formatting or label can safely be ignored - they don't play any role with the "Fullcalendar NG" setting.
 
-Next you open the settings for this format and map the fields in the available select lists. Most commonly that's the date field and the title.
+Next you open the settings dialog for this format and map the fields in the available select lists. Most commonly that's the date field and the title.
 
 ![field-mapping](https://user-images.githubusercontent.com/842066/158639177-fae26573-b584-4773-b342-1fd83270337e.png)
 
