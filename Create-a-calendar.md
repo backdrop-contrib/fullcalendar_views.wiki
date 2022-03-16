@@ -2,4 +2,22 @@ First create a content type with a date field. Supported field types are core Da
 
 The create a new view (on /admin/structure/views/add), for example a page. Choose your content type with date field.
 
-As Display format choose "Fullcalendar NG".
+As Display format choose "Fullcalendar NG". Items to display - "unlimited", uncheck "Use a pager".
+
+Continue and configure.
+
+Now add your date field to the list of fields. The field formatting or label can safely be ignored - they don't play any role with the "Fullcalendar NG" setting.
+
+Next you open the settings for this format and map the fields in the available select lists. Most commonly that's the date field and the title.
+
+Save the settings and update the preview, and there's your calendar.
+
+But what's that? The title of the event looks odd (has escaped markup) and there's eventually a warning: "The "Multiple field setting" for the field_datedate field is currently to display all in one row, which is not recommended."
+
+Easy to fix:
+
+1. Edit the title field and uncheck "Link this field to the original piece of content", apply
+2. Edit the date field and under "Multiple field settings" uncheck "Display all values in the same row", apply
+
+That's it.
+
